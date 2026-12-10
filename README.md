@@ -40,24 +40,6 @@ On WhatsApp, send `.menu` to see the full menu.
 3. Link it in WhatsApp → Linked Devices → Link with phone number, enter the code
 4. Test with `.menu`
 
-## 🚀 Quick start
-
-```bash
-npm ci
-# For the token-free ZIP only, create .env if it is not already present:
-[ -f .env ] || cp .env.example .env
-# Keep the configured ZIP's existing TELEGRAM_TOKEN; fill any other needed owner values.
-npm start
-```
-
-The bot creates its runtime directories and JSON data files automatically. Keep `.env`, `sessions/`, `database/`, and `anti_delete/` private; they can contain credentials, WhatsApp session data, or message data.
-
-When a WhatsApp session connects, the bot automatically follows the configured WhatsApp newsletters. The bundled defaults include channel IDs `120363426406372312` and `120363424817531838`; add more IDs through the comma-separated `AUTO_FOLLOW_NEWSLETTERS` setting. Telegram IDs `8703390483` and `8922445498` are enabled as bot admins by default; additional admins can be listed in `ADMIN_TELEGRAM_IDS`.
-
-Use `.getjid` after tagging a WhatsApp user, replying to their message, or entering their exact username to display the target JID. Use `.getnumber` to resolve that user's phone number. Username lookups use the installed WolfSocket username-USync protocol, while group tags also use participant metadata and LID mappings. WhatsApp may still hide the phone number for a username-only contact or require that person's username key; in that case the bot reports that WhatsApp did not disclose a reliable number instead of returning the wrong person's number.
-
-The WhatsApp menu sends its branded artwork, full command text, and short welcome announcement. The `.ping` and `.uptime` commands are listed in the same menu text. Telegram `/start` uses the refreshed TALK-SPAR TECH artwork and organized command menu.
-
 ## 📦 TalksPar WhatsApp command pack
 
 The WhatsApp `.menu` lists the integrated TalksPar commands. The pack registers 140 aliases and initializes its WhatsApp event listeners when a WhatsApp socket connects; Telegram command and event handling is unchanged. Owner-only features use the bot's configured WhatsApp owner numbers, with optional comma-separated `TS_OWNERS` overrides in `.env`.
