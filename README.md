@@ -16,7 +16,8 @@
 ![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-🤖 Pair on Telegram: [@Talk_spar_bot](https://t.me/Talk_spar_bot) • 🌐 Pair on the web: [talk-spar-pairing.zone.id](https://talk-spar-pairing.zone.id)
+[![Pair on Telegram](https://img.shields.io/badge/Telegram-Pair_Now-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Talk_spar_bot)
+[![Pair on Web](https://img.shields.io/badge/Web-Pair_Now-FFD700?style=for-the-badge&logo=googlechrome&logoColor=black)](https://talk-spar-pairing.zone.id)
 
 </div>
 
@@ -59,7 +60,10 @@ Send `.menu` on WhatsApp to see the full menu.
 
 ## 🔗 Pairing
 
-1. Start the bot and open Telegram [@Talk_spar_bot](https://t.me/Talk_spar_bot), or open [talk-spar-pairing.zone.id](https://talk-spar-pairing.zone.id)
+[![Pair on Telegram](https://img.shields.io/badge/Telegram-Pair_Now-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Talk_spar_bot)
+[![Pair on Web](https://img.shields.io/badge/Web-Pair_Now-FFD700?style=for-the-badge&logo=googlechrome&logoColor=black)](https://talk-spar-pairing.zone.id)
+
+1. Tap one of the buttons above to open Telegram or the web pairing page
 2. Send `/pair` with your WhatsApp number
 3. Link it in WhatsApp → Linked Devices → Link with phone number, enter the code
 4. Test with `.menu`
