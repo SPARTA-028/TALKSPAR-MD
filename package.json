@@ -1,0 +1,57 @@
+{
+  "name": "talk-spar-bot",
+  "version": "1.0.0",
+  "description": "Telegram control bot for WhatsApp sessions and utility commands",
+  "main": "index.js",
+  "scripts": {
+    "start": "if [ ! -d node_modules/dotenv ] || [ ! -d node_modules/wolfsocket ]; then npm install --omit=dev --no-audit --no-fund --legacy-peer-deps; fi; node index.js",
+    "dev": "nodemon index.js",
+    "verify:social": "node verify-social-downloaders.js",
+    "verify:commands": "node verify-commands.js",
+    "verify:antidelete": "node verify-antidelete.js",
+    "verify:chatbot": "node verify-chatbot.js",
+    "verify:menu": "node verify-menu.js",
+    "verify:talkspar": "node verify-talkspar.js",
+    "verify:play": "node verify-play.js",
+    "verify:ports": "node verify-ports.js",
+    "verify:video": "node verify-video.js",
+    "wolfsocket:info": "node -e \"const p=require('wolfsocket/package.json');console.log(p.name,p.version)\""
+  },
+  "dependencies": {
+    "@distube/ytdl-core": "^4.14.4",
+    "axios": "^1.6.0",
+    "blacklord-bttns": "latest",
+    "canvas": "^3.2.3",
+    "chalk": "^4.1.2",
+    "cheerio": "1.0.0",
+    "dotenv": "^16.3.1",
+    "ffmpeg-static": "^5.3.0",
+    "form-data": "^4.0.0",
+    "jimp": "^1.6.1",
+    "js-confuser": "^2.1.3",
+    "lolcatjs": "^2.4.3",
+    "pino": "^8.16.0",
+    "prettier": "^3.9.6",
+    "sharp": "^0.33.3",
+    "telegraf": "^4.15.0",
+    "terser": "^5.51.2",
+    "yt-search": "^2.10.4",
+    "wolfsocket": "^1.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "allowScripts": {
+    "canvas@3.2.3": true,
+    "ffmpeg-static@5.3.0": true,
+    "protobufjs@7.6.6": true,
+    "sharp@0.33.5": true,
+    "sleep@6.3.0": true
+  },
+  "overrides": {
+    "blacklord-socket": "$wolfsocket"
+  }
+}

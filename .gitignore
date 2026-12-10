@@ -1,0 +1,8 @@
+node_modules/
+.env
+sessions/
+database/*.json
+anti_delete/
+talkspar_data/
+command-verification-report.json
+*.log
