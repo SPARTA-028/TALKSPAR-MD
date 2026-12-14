@@ -6,9 +6,9 @@
 
 **A powerful multi-device WhatsApp bot with 20+ command categories: AI, music, games, stickers, economy, social downloaders & group tools. Built with Node.js by SPARTA-28.**
 
-![GitHub stars](https://img.shields.io/github/stars/SPARTA-028/TALKSPAR-MD?style=flat-square)
-![GitHub forks](https://img.shields.io/github/forks/SPARTA-028/TALKSPAR-MD?style=flat-square)
-![GitHub watchers](https://img.shields.io/github/watchers/SPARTA-028/TALKSPAR-MD?style=flat-square)
+[![GitHub stars](https://img.shields.io/github/stars/SPARTA-028/TALKSPAR-MD?style=flat-square)](https://github.com/SPARTA-028/TALKSPAR-MD/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/SPARTA-028/TALKSPAR-MD?style=flat-square)](https://github.com/SPARTA-028/TALKSPAR-MD/fork)
+[![GitHub watchers](https://img.shields.io/github/watchers/SPARTA-028/TALKSPAR-MD?style=flat-square)](https://github.com/SPARTA-028/TALKSPAR-MD/watchers)
 ![Last commit](https://img.shields.io/github/last-commit/SPARTA-028/TALKSPAR-MD?style=flat-square)
 ![Repo size](https://img.shields.io/github/repo-size/SPARTA-028/TALKSPAR-MD?style=flat-square)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
@@ -18,6 +18,7 @@
 
 [![Pair on Telegram](https://img.shields.io/badge/Telegram-Pair_Now-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Talk_spar_bot)
 [![Pair on Web](https://img.shields.io/badge/Web-Pair_Now-FFD700?style=for-the-badge&logo=googlechrome&logoColor=black)](https://talk-spar-pairing.zone.id)
+[![Fork this repo](https://img.shields.io/badge/GitHub-Fork_This_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SPARTA-028/TALKSPAR-MD/fork)
 
 </div>
 
