@@ -17,7 +17,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 [![Pair on Telegram](https://img.shields.io/badge/Telegram-Pair_Now-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Talk_spar_bot)
-[![Pair on Web](https://img.shields.io/badge/Web-Pair_Now-FFD700?style=for-the-badge&logo=googlechrome&logoColor=black)](https://talk-spar-pairing.zone.id)
+[![Pair on Web](https://img.shields.io/badge/Web-Pair_Now-FFD700?style=for-the-badge&logo=googlechrome&logoColor=black)](https://pair.sparta28.cv)
 [![Fork this repo](https://img.shields.io/badge/GitHub-Fork_This_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SPARTA-028/TALKSPAR-MD/fork)
 
 </div>
@@ -62,7 +62,7 @@ Send `.menu` on WhatsApp to see the full menu.
 ## 🔗 Pairing
 
 [![Pair on Telegram](https://img.shields.io/badge/Telegram-Pair_Now-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Talk_spar_bot)
-[![Pair on Web](https://img.shields.io/badge/Web-Pair_Now-FFD700?style=for-the-badge&logo=googlechrome&logoColor=black)](https://talk-spar-pairing.zone.id)
+[![Pair on Web](https://img.shields.io/badge/Web-Pair_Now-FFD700?style=for-the-badge&logo=googlechrome&logoColor=black)](https://pair.sparta28.cv)
 
 1. Tap one of the buttons above to open Telegram or the web pairing page
 2. Send `/pair` with your WhatsApp number
